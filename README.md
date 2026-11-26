@@ -143,13 +143,13 @@
 
 <p align="center">
     <div align="center" class="icons-social" style="margin-left: 10px;">
-        <a target="_blank" href="https://www.linkedin.com/in/alessandro-dante-cabrera-altamirano-13b573252/">
+        <a target="_blank" href="https://www.linkedin.com/in/alessandro-dante-cabrera-altamirano-13b573252/](https://www.linkedin.com/in/gregorio-manuel-leon-tenorio-614b138b/">
             <img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png" style="margin-left: 10px;" >
         </a>
         <a style="margin-left: 10px;" target="_blank" href="https://discord.gg/HYUExjAk">
             <img src="https://img.icons8.com/doodle/40/000000/github--v1.png">
         </a>
-        <a style="margin-left: 10px;" target="_blank" href="mailto:alessandrodjunior28@gmail.com">
+        <a style="margin-left: 10px;" target="_blank" href="mailto:aalessandrodjunior28@gmail.com">
             <img src="https://img.icons8.com/doodle/2x/gmail-new.png" style="height: 40px; width: 40px;">
         </a>
     </div>
