@@ -158,5 +158,5 @@
 
 <div align="center">
   :heart_eyes: Obrigado por visualizar meu perfil, tenha um bom dia! :wink: <br/>
-  &copy; 2025 Brayan Alexis
+  &copy; 2025 Alessandro Dante
 </div>
